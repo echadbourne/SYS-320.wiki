@@ -65,3 +65,34 @@ Old style CMD commands and new style Powershell commands both work in Powershell
 
 ![image](https://github.com/user-attachments/assets/5ebe0622-78e4-46a1-b135-0ad0d23bf744)
 
+### Powershell & CMD Commands
+
+Get-Alias gives the new style powershell command name of old style CMD command names
+
+![image](https://github.com/user-attachments/assets/accd9883-00bd-45b4-8eee-0a3e02885ac2)
+
+## Execution Policies
+
+Powershell's execution policy is a safety feature that controls the conditions under which PowerShell loads configuration files and runs scripts. It helps prevent the execution of malicious scripts.
+
+`AllSigned`
+ - Requires that all scripts and configuration files be signed by a trusted publisher
+ - Prompts you before running scripts from publishers that you haven't yet classified as trusted or untrusted
+ - Risks running signed but malicious scripts
+
+`Bypass`
+ - Nothing is blocked and there are no warnings or prompts
+
+`RemoteSigned`
+ - Requires a digital signature from a trusted publisher on scripts and configuration
+ - Doesn't require digital signatures on scripts that are written on the local computer
+
+## `RemoteSigned` Execution Policy
+
+Doesn't require digital signatures on scripts that are written on the local computer
+
+![image](https://github.com/user-attachments/assets/57bb27ff-ef78-4450-97c0-0e45c596e3b0)
+
+## Executing Scripts
+
+Both / or \ as a path separator works. However, one way to be cross-platform is to always use /

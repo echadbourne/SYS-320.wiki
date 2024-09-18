@@ -2,12 +2,12 @@ Start by opening terminal on the Ubuntu VM and becoming a superuser with `sudo s
 
 Then generate SSH Keys
 
-`ssh-keygen -t ed25519 -C "[email]"
+`ssh-keygen -t ed25519 -C "[email]`
 
 Enter and remember a passphrase
 
 Check if the SSH Client is running
- - `eval "$(ssh-agent -s)"
+ - `eval "$(ssh-agent -s)`
 
 Add your ssh private key to the ssh-agent (if you used a different name use this instead of "id_ed25519"
  - `ssh-add /root/.ssh/id_ed25519`

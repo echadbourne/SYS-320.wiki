@@ -9,7 +9,7 @@ You now have the directory. Create a week 1 directory and a file inside it
 
 Tell git who you are
  - `git config --global user.email "email"`
- - `git config --global user.name "name"
+ - `git config --global user.name "name"`
 
 Go to the base directory `cd ..`
 
